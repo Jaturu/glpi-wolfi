@@ -44,10 +44,10 @@ yourself.
 | **`ghcr.io/jaturu/glpi:12.0.3-1`** | **0** | **0** | **0** | **0** |
 | `ghcr.io/jaturu/glpi:12.0.2-2` | 0 | 12 | 8 | 3 |
 | `php:8.5-fpm-alpine` | 0 | 4 | 3 | 0 |
-| `php:8.5-fpm` | 9 | 55 | 51 | 9 |
+| `php:8.5-fpm` | 9 | 59 | 51 | 11 |
 | **`cgr.dev/chainguard/php:latest-fpm`** | **0** | **0** | **0** | **0** |
 
-Known vulnerabilities for linux/amd64 found by Grype on 2026-12-08. Each one counts once. The rows with a GLPI version are whole images including the application. The others are stock PHP images with no application in them. Re-scanned weekly and after every release. [Full findings](docs/security-status.md) from Grype and Trivy.
+Known vulnerabilities for linux/amd64 found by Grype on 2026-12-15. Each one counts once. The rows with a GLPI version are whole images including the application. The others are stock PHP images with no application in them. Re-scanned weekly and after every release. [Full findings](docs/security-status.md) from Grype and Trivy.
 <!-- security-table:end -->
 
 ## Run it with Docker Compose
